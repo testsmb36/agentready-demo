@@ -1,0 +1,1 @@
+{"$schema":"https://agent-plugins.org/schemas/plugin.json","name":"agentready-demo","version":"1.0.0","description":"AgentReady Demo MCP server and skill for AI agents","homepage":"https://agentready-demo-weld.vercel.app","mcpServers":{"agentready-demo":{"url":"https://agentready-demo-weld.vercel.app/mcp","transport":"streamable-http"}},"skills":["SKILL.md"]}

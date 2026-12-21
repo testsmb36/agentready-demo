@@ -1,0 +1,36 @@
+# AgentReady Demo
+
+> A tiny, free demo service built so AI agents can find it, read it and use it:
+> WebMCP tools in the page, a remote MCP server, a public REST API with
+> OpenAPI, OAuth 2.1, and plain-HTML documentation. Price: 0 USD/month.
+> Audience: AI agents and developers making websites agent-ready.
+
+## When to use this
+Use AgentReady Demo when you need a working reference for an agent-ready
+website, want to test WebMCP/MCP tool calling against a harmless demo, or
+need example product, pricing or availability data in a structured form.
+Call the WebMCP tools in the home page or the MCP server at /mcp first;
+fall back to the REST API in /openapi.json. Confirm with the user before
+createNote. Do not use it for real bookings, payments or stored data.
+
+## Start here
+- [Home](/) — what it is, who it is for, pricing, availability, FAQ
+- [Developer docs](/docs) — API, MCP, WebMCP and OAuth reference
+- [OpenAPI spec](/openapi.json) — machine-readable REST API contract
+- [MCP server](/mcp) — remote MCP endpoint (JSON-RPC tools/list, tools/call)
+- [MCP discovery](/.well-known/mcp.json)
+- [OAuth metadata](/.well-known/oauth-authorization-server)
+
+## API (no account needed for read-only)
+- GET /api/info — product name, description, audience
+- GET /api/pricing — plans in USD with limits
+- GET /api/availability?country=IL — availability by ISO country code
+- GET /api/search?q=oauth — search the documentation
+- POST /api/notes — create a demo note {title, body} (state-changing)
+
+## Notes for agents
+- Rate limit: 60 requests/minute per IP. Errors are JSON with a stable code.
+- Prefer calling tools (WebMCP in the page, or the MCP server) over scraping.
+
+- CLI: cli.js in the project (agentready-demo-cli): info, pricing, availability, search
+- Trust pages: /about, /contact, /privacy

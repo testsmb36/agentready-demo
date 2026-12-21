@@ -1,0 +1,1 @@
+{"name":"agentready-demo-cli","version":"1.0.0","description":"CLI for the AgentReady Demo API","bin":{"agentready":"cli.js"},"license":"MIT"}

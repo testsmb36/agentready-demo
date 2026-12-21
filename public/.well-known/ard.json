@@ -1,0 +1,77 @@
+{
+ "version": "0.91",
+ "entries": [
+  {
+   "identifier": "urn:air:agentready-demo-weld.vercel.app:mcp",
+   "displayName": "AgentReady Demo MCP Server",
+   "url": "https://agentready-demo-weld.vercel.app/mcp/server-card",
+   "description": "Product MCP server: info, pricing, availability, docs search, notes.",
+   "mediaType": "application/mcp-server-card+json",
+   "type": "application/mcp-server-card+json",
+   "trustManifest": {
+    "identity": "https://agentready-demo-weld.vercel.app/",
+    "contributor": "https://agentready-demo-weld.vercel.app/",
+    "evidence": [
+     {
+      "type": "self-published",
+      "url": "https://agentready-demo-weld.vercel.app/.well-known/ard.json"
+     }
+    ]
+   }
+  },
+  {
+   "identifier": "urn:air:agentready-demo-weld.vercel.app:mcp-docs",
+   "displayName": "AgentReady Demo Docs MCP Server",
+   "url": "https://agentready-demo-weld.vercel.app/mcp-docs/server-card",
+   "description": "Documentation MCP server for AgentReady Demo.",
+   "mediaType": "application/mcp-server-card+json",
+   "type": "application/mcp-server-card+json",
+   "trustManifest": {
+    "identity": "https://agentready-demo-weld.vercel.app/",
+    "contributor": "https://agentready-demo-weld.vercel.app/",
+    "evidence": [
+     {
+      "type": "self-published",
+      "url": "https://agentready-demo-weld.vercel.app/.well-known/ard.json"
+     }
+    ]
+   }
+  },
+  {
+   "identifier": "urn:air:agentready-demo-weld.vercel.app:api",
+   "displayName": "AgentReady Demo REST API",
+   "url": "https://agentready-demo-weld.vercel.app/openapi.json",
+   "description": "Public REST API described by OpenAPI.",
+   "mediaType": "application/vnd.oai.openapi+json",
+   "type": "application/vnd.oai.openapi+json",
+   "trustManifest": {
+    "identity": "https://agentready-demo-weld.vercel.app/",
+    "contributor": "https://agentready-demo-weld.vercel.app/",
+    "evidence": [
+     {
+      "type": "self-published",
+      "url": "https://agentready-demo-weld.vercel.app/.well-known/ard.json"
+     }
+    ]
+   }
+  },
+  {
+   "identifier": "urn:air:agentready-demo-weld.vercel.app:skill",
+   "displayName": "Use AgentReady Demo",
+   "url": "https://agentready-demo-weld.vercel.app/llms.txt",
+   "description": "Agent skill guidance for using AgentReady Demo.",
+   "mediaType": "text/markdown",
+   "type": "text/markdown",
+   "trustManifest": {
+    "identity": "https://agentready-demo-weld.vercel.app/",
+    "contributor": "https://agentready-demo-weld.vercel.app/",
+    "evidence": [
+     {
+      "type": "self-published",
+      "url": "https://agentready-demo-weld.vercel.app/.well-known/ard.json"
+     }
+    ]
+   }
+  }
+ ]
+}

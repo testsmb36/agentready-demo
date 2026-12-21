@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgentReady Demo — a tiny service AI agents can actually use</title>
+<meta name="description" content="AgentReady Demo is a free demo service built for AI agents: WebMCP tools in the page, a remote MCP server, a public REST API with OpenAPI, OAuth, llms.txt and plain-HTML docs.">
+<link rel="canonical" href="/">
+<meta property="og:title" content="AgentReady Demo">
+<meta property="og:description" content="A tiny free service AI agents can find, read and use: WebMCP, MCP server, public API, OpenAPI, OAuth.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/og.png">
+<meta name="keywords" content="agent-ready website, WebMCP tools, MCP server, public API">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "AgentReady Demo",
+  "url": "/",
+  "keywords": "agent-ready website, WebMCP tools, MCP server, public API",
+  "knowsAbout": ["WebMCP", "Model Context Protocol", "OpenAPI", "agent-ready websites"],
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Web",
+  "description": "A free demo service built for AI agents: WebMCP tools, a remote MCP server, a public REST API with OpenAPI and OAuth.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is AgentReady Demo and who is it for?",
+      "acceptedAnswer": { "@type": "Answer", "text": "AgentReady Demo is a free demo service for AI agents and the developers building them. It shows how a website exposes callable actions through WebMCP, a remote MCP server and a public REST API." } },
+    { "@type": "Question", "name": "How much does AgentReady Demo cost?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It is free. The demo plan costs 0 USD per month, with a rate limit of 60 requests per minute per IP." } },
+    { "@type": "Question", "name": "How can an AI agent use this site?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Call the WebMCP tools registered in this page, connect to the MCP server at /mcp, or use the REST API documented in /openapi.json. Start with /llms.txt." } }
+  ]
+}
+</script>
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:760px;margin:0 auto;padding:24px 20px 64px;line-height:1.65;color:#14202e}
+h1{font-size:2rem;line-height:1.2} code{background:#eef3f7;padding:1px 6px;border-radius:4px}
+a{color:#0a6c5c} .card{border:1px solid #d7e1e8;border-radius:12px;padding:16px 20px;margin:16px 0}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"AgentReady Demo","url":"https://agentready-demo-weld.vercel.app/","email":"support@agentready-demo-weld.vercel.app","contactPoint":{"@type":"ContactPoint","email":"support@agentready-demo-weld.vercel.app","contactType":"customer support"},"address":{"@type":"PostalAddress","addressLocality":"Tel Aviv","addressCountry":"IL"},"sameAs":["https://ora.ai/score/agentready-demo-weld.vercel.app","https://is-agentic.com/scan/agentready-demo-weld.vercel.app"]}
+</script>
+<link rel="canonical" href="https://agentready-demo-weld.vercel.app/">
+<link rel="ard" href="/.well-known/ard.json">
+<link rel="alternate" type="text/markdown" href="/index.md">
+<meta name="keywords" content="agent ready website, MCP server, WebMCP, agent API">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ItemList","name":"Use it as an agent","itemListElement":[{"@type":"ListItem","position":1,"name":"WebMCP tools","url":"https://agentready-demo-weld.vercel.app/#webmcp"},{"@type":"ListItem","position":2,"name":"MCP server","url":"https://agentready-demo-weld.vercel.app/developers"},{"@type":"ListItem","position":3,"name":"REST API","url":"https://agentready-demo-weld.vercel.app/docs"}]}
+</script>
+</head>
+<body>
+<header>
+<h1>AgentReady Demo</h1>
+<p><strong>What it is:</strong> a tiny, free demo service built so AI agents can find it, read it and use it without clicking through a human interface.</p>
+<p><strong>Who it is for:</strong> AI agents, and developers who want a working reference for making a website agent-ready.</p>
+<p><strong>Price:</strong> free — 0 USD per month. Rate limit: 60 requests per minute per IP. No account needed for read-only tools.</p>
+</header>
+
+<main>
+<section class="card">
+<h2>Use it as an agent</h2>
+<ul>
+<li><strong>WebMCP:</strong> this page registers callable tools (<code>getProductInfo</code>, <code>getPricing</code>, <code>checkAvailability</code>, <code>searchDocs</code>, <code>createNote</code>) via <code>navigator.modelContext.registerTool</code>.</li>
+<li><strong>MCP server:</strong> remote MCP endpoint at <a href="/mcp"><code>/mcp</code></a> (JSON-RPC: <code>tools/list</code>, <code>tools/call</code>). Discovery: <a href="/.well-known/mcp.json"><code>/.well-known/mcp.json</code></a>.</li>
+<li><strong>REST API:</strong> public API documented in <a href="/openapi.json">OpenAPI</a> — try <a href="/api/info"><code>/api/info</code></a>, <a href="/api/pricing"><code>/api/pricing</code></a>, <a href="/api/availability"><code>/api/availability</code></a>.</li>
+<li><strong>OAuth:</strong> authorization server metadata at <a href="/.well-known/oauth-authorization-server"><code>/.well-known/oauth-authorization-server</code></a> (OAuth 2.1, authorization code + PKCE).</li>
+<li><strong>Docs:</strong> <a href="/developers">developer portal</a>, <a href="/docs">developer documentation</a>, <a href="/llms.txt">llms.txt</a>, <a href="/llms-full.txt">llms-full.txt</a>.</li>
+</ul>
+</section>
+
+<section>
+<h2>Pricing</h2>
+<table>
+<tr><th>Plan</th><th>Price</th><th>Limits</th></tr>
+<tr><td>Demo</td><td>0 USD/month</td><td>60 requests/minute, read-only tools without an account, note creation with OAuth</td></tr>
+</table>
+</section>
+
+<section>
+<h2>Availability</h2>
+<p>Available worldwide, in English and Hebrew. The service is a stateless demo; notes created through the API are echoed back and not stored.</p>
+</section>
+
+<section>
+<h2>Frequently asked questions</h2>
+<h3>What is AgentReady Demo and who is it for?</h3>
+<p>A free demo service for AI agents and their developers, showing WebMCP, a remote MCP server and a public REST API on one small site.</p>
+<h3>How much does it cost?</h3>
+<p>Nothing. 0 USD per month, 60 requests per minute per IP.</p>
+<h3>How can an agent start?</h3>
+<p>Read <a href="/llms.txt">/llms.txt</a>, then call a WebMCP tool in this page, connect to <code>/mcp</code>, or call <code>/api/info</code>.</p>
+</section>
+</main>
+
+<footer>
+<p><a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy">Privacy</a> · <a href="/docs">Docs</a> · <a href="/openapi.json">OpenAPI</a> · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">Sitemap</a></p>
+</footer>
+
+<script>
+// WebMCP: expose this page's actions as tools an in-browser agent can call.
+(function () {
+  var mc = (typeof document !== "undefined" && document.modelContext) ||
+           (typeof navigator !== "undefined" && navigator.modelContext);
+  if (!mc || typeof mc.registerTool !== "function") return;
+
+  function api(path, options) {
+    return fetch(path, options).then(function (r) { if (r.ok) return r.json(); return fetch(path.split("?")[0] + ".json").then(function (r2) { return r2.json(); }); });
+  }
+
+  mc.registerTool({
+    name: "getProductInfo",
+    title: "Get product info",
+    description: "Returns what AgentReady Demo is, who it is for, and how agents can use it. Read-only, no account needed.",
+    inputSchema: { type: "object", properties: {}, additionalProperties: false },
+    outputSchema: { type: "object", properties: { name: { type: "string" }, description: { type: "string" }, audience: { type: "string" } } },
+    annotations: { readOnlyHint: true },
+    execute: function () { return api("/api/info"); }
+  });
+
+  mc.registerTool({
+    name: "getPricing",
+    title: "Get pricing",
+    description: "Returns the current pricing plans in USD, including limits. Read-only, no account needed.",
+    inputSchema: { type: "object", properties: {}, additionalProperties: false },
+    outputSchema: { type: "object", properties: { plans: { type: "array" } } },
+    annotations: { readOnlyHint: true },
+    execute: function () { return api("/api/pricing"); }
+  });
+
+  mc.registerTool({
+    name: "checkAvailability",
+    title: "Check availability",
+    description: "Checks whether the demo service is available in a country (ISO 3166-1 alpha-2 code, e.g. IL or US). Read-only.",
+    inputSchema: { type: "object", properties: { country: { type: "string", pattern: "^[A-Z]{2}$" } }, required: ["country"], additionalProperties: false },
+    outputSchema: { type: "object", properties: { country: { type: "string" }, available: { type: "boolean" } } },
+    annotations: { readOnlyHint: true },
+    execute: function (args) { return api("/api/availability?country=" + encodeURIComponent(args.country)); }
+  });
+
+  mc.registerTool({
+    name: "searchDocs",
+    title: "Search documentation",
+    description: "Searches the developer documentation for a query and returns matching sections with URLs. Read-only. Results contain documentation text.",
+    inputSchema: { type: "object", properties: { query: { type: "string", minLength: 1 } }, required: ["query"], additionalProperties: false },
+    outputSchema: { type: "object", properties: { results: { type: "array" } } },
+    annotations: { readOnlyHint: true, untrustedContentHint: true },
+    execute: function (args) { return api("/api/search?q=" + encodeURIComponent(args.query)); }
+  });
+
+  mc.registerTool({
+    name: "createNote",
+    title: "Create a note",
+    description: "Creates a demo note with a title and body and returns it with an id. This changes state, so confirm with the user first. Notes are echoed, not stored.",
+    inputSchema: { type: "object", properties: { title: { type: "string", minLength: 1 }, body: { type: "string" } }, required: ["title"], additionalProperties: false },
+    outputSchema: { type: "object", properties: { id: { type: "string" }, title: { type: "string" } } },
+    annotations: { readOnlyHint: false, consequentialHint: true },
+    execute: function (args) {
+      return api("/api/notes", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(args) });
+    }
+  });
+})();
+</script>
+</body>
+</html>

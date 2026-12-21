@@ -1,0 +1,14 @@
+{
+ "resource": "https://agentready-demo-weld.vercel.app/api",
+ "authorization_servers": [
+  "https://agentready-demo-weld.vercel.app"
+ ],
+ "scopes_supported": [
+  "read",
+  "notes:write"
+ ],
+ "bearer_methods_supported": [
+  "header"
+ ],
+ "resource_documentation": "https://agentready-demo-weld.vercel.app/auth.md"
+}

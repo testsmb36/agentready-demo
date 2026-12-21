@@ -1,0 +1,20 @@
+{
+ "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+ "name": "app.vercel.agentready-demo-weld/mcp-docs",
+ "title": "AgentReady Demo Docs MCP Server",
+ "description": "Product MCP server: info, pricing, availability, docs search, notes.",
+ "version": "1.0.0",
+ "remotes": [
+  {
+   "type": "streamable-http",
+   "url": "https://agentready-demo-weld.vercel.app/mcp-docs"
+  }
+ ],
+ "icons": [
+  {
+   "src": "https://agentready-demo-weld.vercel.app/og.png",
+   "mimeType": "image/png"
+  }
+ ],
+ "websiteUrl": "https://agentready-demo-weld.vercel.app/"
+}

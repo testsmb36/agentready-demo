@@ -1,0 +1,7 @@
+# AgentReady Demo docs
+
+> Focused index for documentation.
+
+- [Docs](https://agentready-demo-weld.vercel.app/docs): product documentation
+- [Developers](https://agentready-demo-weld.vercel.app/developers): API, MCP, OAuth, CLI
+- [OpenAPI](https://agentready-demo-weld.vercel.app/openapi.json): machine-readable spec

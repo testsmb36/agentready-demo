@@ -1,0 +1,12 @@
+{
+ "keys": [
+  {
+   "kty": "OKP",
+   "crv": "Ed25519",
+   "x": "A7biWtI2nNh_YWI7qoY50995pKGP-YNv-ZFpq-CJCmU",
+   "kid": "agentready-demo-1",
+   "nbf": 1797000000,
+   "exp": 1897000000
+  }
+ ]
+}
